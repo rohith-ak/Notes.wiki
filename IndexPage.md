@@ -1,3 +1,8 @@
-# Checking Header 1
-## Checking header 2
-[Kmeans](https://github.com/rohith-ak/Notes/wiki/Kmeans)
+# Basic Math
+## 
+# Unsupervised learning
+## [Kmeans](https://github.com/rohith-ak/Notes/wiki/Kmeans)
+
+# Supervised learning
+
+# Neural Network and deep learning
